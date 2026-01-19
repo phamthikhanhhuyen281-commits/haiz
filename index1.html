@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khánh Huyền | Portfolio Cá Nhân</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* CSS Nâng Cao */
+        :root {
+            --main-bg: #0f0c29;
+            --gradient: linear-gradient(to right, #24243e, #302b63, #0f0c29);
+            --accent: #00d2ff;
+            --text: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        
+        body {
+            background: var(--main-bg);
+            color: var(--text);
+            font-family: 'Roboto', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Thanh Menu */
+        nav {
+            position: fixed; width: 100%; padding: 20px 50px;
+            display: flex; justify-content: space-between; align-items: center;
+            background: rgba(0,0,0,0.8); z-index: 1000;
+        }
+        .nav-links a {
+            color: white; text-decoration: none; margin-left: 20px;
+            font-weight: bold; transition: 0.3s;
+        }
+        .nav-links a:hover { color: var(--accent); }
+
+        /* Banner cực đại */
+        .hero {
+            height: 100vh; background: var(--gradient);
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+            text-align: center; position: relative;
+        }
+        .hero h1 { font-family: 'Montserrat'; font-size: 5rem; letter-spacing: 5px; }
+        .hero span { color: var(--accent); }
+        
+        /* Hiệu ứng gõ chữ giả */
+        .typewriter { font-size: 1.5rem; opacity: 0.8; margin-top: 10px; }
+
+        /* Section chung */
+        section { padding: 100px 10%; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        h2.title { font-size: 3rem; text-align: center; margin-bottom: 50px; font-family: 'Montserrat'; }
+
+        /* Về tôi & Chỉ số */
+        .about-container { display: flex; gap: 50px; align-items: center; }
+        .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; width: 100%; }
+        .stat-item { background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; text-align: center; }
+        .stat-item h4 { font-size: 2rem; color: var(--accent); }
+
+        /* Kỹ năng & Thanh phần trăm */
+        .skill-bar { margin-bottom: 20px; }
+        .bar-bg { background: #444; height: 10px; border-radius: 5px; margin-top: 5px; }
+        .bar-fill { background: var(--accent); height: 100%; border-radius: 5px; transition: 1s; }
+
+        /* Hành trình (Timeline) */
+        .timeline { position: relative; max-width: 800px; margin: auto; }
+        .timeline-item { padding: 20px; border-left: 2px solid var(--accent); position: relative; margin-bottom: 20px; }
+        .timeline-item::before { 
+            content: ''; position: absolute; left: -9px; top: 25px; 
+            width: 15px; height: 15px; background: var(--accent); border-radius: 50%;
+        }
+
+        /* Nút kêu gọi */
+        .cta-btn {
+            margin-top: 30px; padding: 15px 40px; border: 2px solid var(--accent);
+            color: var(--accent); text-decoration: none; border-radius: 30px;
+            font-weight: bold; transition: 0.4s;
+        }
+        .cta-btn:hover { background: var(--accent); color: #000; }
+
+        footer { text-align: center; padding: 50px; opacity: 0.5; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 3rem; }
+            .about-container { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">KHANH HUYEN</div>
+        <div class="nav-links">
+            <a href="#about">Về Tôi</a>
+            <a href="#skills">Kỹ Năng</a>
+            <a href="#journey">Hành Trình</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>I'M <span>KHANH HUYEN</span></h1>
+        <p class="typewriter">Học sinh - Người sáng tạo nội dung - Người yêu công nghệ</p>
+        <a href="#about" class="cta-btn">Khám phá thế giới của tôi</a>
+    </section>
+
+    <section id="about">
+        <h2 class="title">Câu Chuyện Của Tôi</h2>
+        <div class="about-container">
+            <div style="flex: 1;">
+                <p>Tôi là một người luôn tin rằng "Sự tò mò là chìa khóa của trí tuệ". Với niềm đam mê cháy bỏng dành cho công nghệ và nghệ thuật, tôi không ngừng thử thách bản thân qua các dự án web, thiết kế đồ họa và các hoạt động xã hội.</p>
+                <br>
+                <div class="stats">
+                    <div class="stat-item"><h4>50+</h4><p>Sách đã đọc</p></div>
+                    <div class="stat-item"><h4>10+</h4><p>Dự án nhỏ</p></div>
+                    <div class="stat-item"><h4>100%</h4><p>Năng lượng</p></div>
+                    <div class="stat-item"><h4>∞</h4><p>Đam mê</p></div>
+                </div>
+            </div>
+            <div style="flex: 1;">
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=500&q=60" alt="Work" style="width:100%; border-radius: 20px;">
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" style="background: rgba(255,255,255,0.02);">
+        <h2 class="title">Vũ Khí Của Tôi</h2>
+        <div style="max-width: 800px; margin: auto;">
+            <div class="skill-bar">
+                <p>Thiết kế Giao diện (HTML/CSS) - 90%</p>
+                <div class="bar-bg"><div class="bar-fill" style="width: 90%;"></div></div>
+            </div>
+            <div class="skill-bar">
+                <p>Kỹ năng Thuyết trình - 85%</p>
+                <div class="bar-bg"><div class="bar-fill" style="width: 85%;"></div></div>
+            </div>
+            <div class="skill-bar">
+                <p>Tiếng Anh - 75%</p>
+                <div class="bar-bg"><div class="bar-fill" style="width: 75%;"></div></div>
+            </div>
+            <div class="skill-bar">
+                <p>Giải quyết vấn đề - 95%</p>
+                <div class="bar-bg"><div class="bar-fill" style="width: 95%;"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="journey">
+        <h2 class="title">Hành Trình Phát Triển</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h4>2023: Khám phá bản thân</h4>
+                <p>Bắt đầu tìm hiểu về lập trình và nhận ra niềm yêu thích với việc xây dựng các trang web.</p>
+            </div>
+            <div class="timeline-item">
+                <h4>2024: Nâng tầm kỹ năng</h4>
+                <p>Tham gia các CLB tại trường, học cách làm việc nhóm và tổ chức sự kiện.</p>
+            </div>
+            <div class="timeline-item" style="border-left-color: var(--accent);">
+                <h4>Tương lai: Chinh phục đỉnh cao</h4>
+                <p>Ước mơ trở thành một chuyên gia trong lĩnh vực công nghệ số.</p>
+            </div>
+        </div>
+    </section>
+
+    <section style="text-align: center; background: var(--accent); color: #000;">
+        <h2 style="font-family: 'Montserrat';">"Làm những gì bạn yêu thích, thành công sẽ theo đuổi bạn."</h2>
+    </section>
+
+    <footer>
+        <p>Thiết kế bởi Khánh Huyền &copy; 2026</p>
+        <div style="margin-top: 10px;">
+            <i class="fab fa-facebook fa-2x"></i>
+            <i class="fab fa-instagram fa-2x" style="margin: 0 20px;"></i>
+            <i class="fab fa-github fa-2x"></i>
+        </div>
+    </footer>
+
+</body>
+</html>
